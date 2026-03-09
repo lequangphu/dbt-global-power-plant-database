@@ -24,8 +24,5 @@ profiles/profiles.yml
 # OS
 .DS_Store
 
-# Interview prep materials
-*interview-prep.md
-
 # Git worktrees
 .worktrees

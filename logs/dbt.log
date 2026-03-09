@@ -8771,3 +8771,378 @@ having count(*) > 1
 [0m20:10:01.745159 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10868c200>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1091b6960>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a887170>]}
 [0m20:10:01.745341 [debug] [MainThread]: Flushing usage events
 [0m20:10:02.897552 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:13:37.798363 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cf03200>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d590b90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d590530>]}
+
+
+============================== 23:13:37.801676 | ac352214-2e51-4d7b-b602-f2257d459dd0 ==============================
+[0m23:13:37.801676 [info ] [MainThread]: Running with dbt=1.11.7
+[0m23:13:37.802009 [debug] [MainThread]: running dbt with arguments {'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'cache_selected_only': 'False', 'debug': 'False', 'log_cache_events': 'False', 'log_path': '/Users/phu/repos/dbt-global-power-plant-database/logs', 'profiles_dir': '/Users/phu/repos/dbt-global-power-plant-database/profiles', 'quiet': 'False', 'write_json': 'True', 'warn_error': 'None', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'target_path': 'None', 'introspect': 'True', 'partial_parse': 'True', 'version_check': 'True', 'log_format': 'default', 'use_colors': 'True', 'static_parser': 'True', 'no_print': 'None', 'invocation_command': 'dbt compile', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'empty': 'False'}
+[0m23:13:37.895202 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'ac352214-2e51-4d7b-b602-f2257d459dd0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10db93ef0>]}
+[0m23:13:37.924559 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'ac352214-2e51-4d7b-b602-f2257d459dd0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d627a40>]}
+[0m23:13:37.925348 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m23:13:37.985218 [debug] [MainThread]: checksum: b80718358155fc17c3559352095564dd56ada1cc1a1c0ef2e62c857e71583775, vars: {}, profile: , target: , version: 1.11.7
+[0m23:13:38.067453 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 9 files added, 3 files changed.
+[0m23:13:38.067875 [debug] [MainThread]: Partial parsing: added file: dbt_global_power_plant_database://models/intermediate/int_country_metrics.sql
+[0m23:13:38.068068 [debug] [MainThread]: Partial parsing: added file: dbt_global_power_plant_database://macros/business_logic_tests.sql
+[0m23:13:38.068236 [debug] [MainThread]: Partial parsing: added file: dbt_global_power_plant_database://models/intermediate/int_annual_plant_metrics.sql
+[0m23:13:38.068422 [debug] [MainThread]: Partial parsing: added file: dbt_global_power_plant_database://models/intermediate/schema_generation.yml
+[0m23:13:38.068585 [debug] [MainThread]: Partial parsing: added file: dbt_global_power_plant_database://macros/calculate_co2_emissions.sql
+[0m23:13:38.068735 [debug] [MainThread]: Partial parsing: added file: dbt_global_power_plant_database://models/marts/mart_country_fuel_summary.sql
+[0m23:13:38.068882 [debug] [MainThread]: Partial parsing: added file: dbt_global_power_plant_database://models/marts/README.md
+[0m23:13:38.069028 [debug] [MainThread]: Partial parsing: added file: dbt_global_power_plant_database://models/intermediate/int_generation_unpivoted.sql
+[0m23:13:38.069210 [debug] [MainThread]: Partial parsing: added file: dbt_global_power_plant_database://models/marts/schema.yml
+[0m23:13:38.069477 [debug] [MainThread]: Partial parsing: updated file: dbt_global_power_plant_database://models/intermediate/schema.yml
+[0m23:13:38.069661 [debug] [MainThread]: Partial parsing: updated file: dbt_global_power_plant_database://macros/README.md
+[0m23:13:38.069830 [debug] [MainThread]: Partial parsing: updated file: dbt_global_power_plant_database://models/intermediate/README.md
+[0m23:13:38.295951 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'ac352214-2e51-4d7b-b602-f2257d459dd0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e91a990>]}
+[0m23:13:38.377839 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/phu/repos/dbt-global-power-plant-database/target/manifest.json
+[0m23:13:38.379458 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/phu/repos/dbt-global-power-plant-database/target/semantic_manifest.json
+[0m23:13:38.392446 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'ac352214-2e51-4d7b-b602-f2257d459dd0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e403c80>]}
+[0m23:13:38.392752 [info ] [MainThread]: Found 7 models, 1 seed, 35 data tests, 1 source, 473 macros
+[0m23:13:38.392953 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'ac352214-2e51-4d7b-b602-f2257d459dd0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e7fa660>]}
+[0m23:13:38.394574 [info ] [MainThread]: 
+[0m23:13:38.394802 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m23:13:38.394952 [info ] [MainThread]: 
+[0m23:13:38.395205 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m23:13:38.397135 [debug] [ThreadPool]: Acquiring new postgres connection 'list_dbt_global_power_plant_database_public'
+[0m23:13:38.432210 [debug] [ThreadPool]: Using postgres connection "list_dbt_global_power_plant_database_public"
+[0m23:13:38.432529 [debug] [ThreadPool]: On list_dbt_global_power_plant_database_public: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "dbt_global_power_plant_database", "target_name": "dev", "connection_name": "list_dbt_global_power_plant_database_public"} */
+select
+      'dbt_global_power_plant_database' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'dbt_global_power_plant_database' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'dbt_global_power_plant_database' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m23:13:38.432721 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:13:38.453716 [debug] [ThreadPool]: SQL status: SELECT 8 in 0.021 seconds
+[0m23:13:38.454623 [debug] [ThreadPool]: On list_dbt_global_power_plant_database_public: ROLLBACK
+[0m23:13:38.455001 [debug] [ThreadPool]: On list_dbt_global_power_plant_database_public: Close
+[0m23:13:38.457944 [debug] [MainThread]: Using postgres connection "master"
+[0m23:13:38.458191 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "dbt_global_power_plant_database", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m23:13:38.458388 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:13:38.476587 [debug] [MainThread]: SQL status: SELECT 8 in 0.018 seconds
+[0m23:13:38.478030 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'ac352214-2e51-4d7b-b602-f2257d459dd0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e47be90>]}
+[0m23:13:38.478288 [debug] [MainThread]: On master: ROLLBACK
+[0m23:13:38.478606 [debug] [MainThread]: On master: Close
+[0m23:13:38.479952 [debug] [Thread-1 (]: Began running node seed.dbt_global_power_plant_database.global_power_plant_database
+[0m23:13:38.480174 [debug] [Thread-2 (]: Began running node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_capacity_mw.99da3f1aee
+[0m23:13:38.480400 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_dbt_global_power_plant_database_public, now seed.dbt_global_power_plant_database.global_power_plant_database)
+[0m23:13:38.480592 [debug] [Thread-3 (]: Began running node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_country.334463d14c
+[0m23:13:38.480796 [debug] [Thread-4 (]: Began running node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_gppd_idnr.4fda9b7d91
+[0m23:13:38.481075 [debug] [Thread-2 (]: Acquiring new postgres connection 'test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_capacity_mw.99da3f1aee'
+[0m23:13:38.481285 [debug] [Thread-1 (]: Began compiling node seed.dbt_global_power_plant_database.global_power_plant_database
+[0m23:13:38.481511 [debug] [Thread-3 (]: Acquiring new postgres connection 'test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_country.334463d14c'
+[0m23:13:38.481724 [debug] [Thread-4 (]: Acquiring new postgres connection 'test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_gppd_idnr.4fda9b7d91'
+[0m23:13:38.481895 [debug] [Thread-2 (]: Began compiling node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_capacity_mw.99da3f1aee
+[0m23:13:38.485206 [debug] [Thread-1 (]: Began executing node seed.dbt_global_power_plant_database.global_power_plant_database
+[0m23:13:38.485433 [debug] [Thread-3 (]: Began compiling node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_country.334463d14c
+[0m23:13:38.485612 [debug] [Thread-4 (]: Began compiling node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_gppd_idnr.4fda9b7d91
+[0m23:13:38.489877 [debug] [Thread-2 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_capacity_mw.99da3f1aee"
+[0m23:13:38.490254 [debug] [Thread-1 (]: Finished running node seed.dbt_global_power_plant_database.global_power_plant_database
+[0m23:13:38.492170 [debug] [Thread-3 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_country.334463d14c"
+[0m23:13:38.493948 [debug] [Thread-4 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_gppd_idnr.4fda9b7d91"
+[0m23:13:38.494241 [debug] [Thread-1 (]: Began running node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_latitude.39a5e4bd77
+[0m23:13:38.494609 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly seed.dbt_global_power_plant_database.global_power_plant_database, now test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_latitude.39a5e4bd77)
+[0m23:13:38.494793 [debug] [Thread-1 (]: Began compiling node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_latitude.39a5e4bd77
+[0m23:13:38.496767 [debug] [Thread-1 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_latitude.39a5e4bd77"
+[0m23:13:38.497093 [debug] [Thread-4 (]: Began executing node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_gppd_idnr.4fda9b7d91
+[0m23:13:38.497349 [debug] [Thread-3 (]: Began executing node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_country.334463d14c
+[0m23:13:38.497703 [debug] [Thread-4 (]: Finished running node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_gppd_idnr.4fda9b7d91
+[0m23:13:38.498069 [debug] [Thread-3 (]: Finished running node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_country.334463d14c
+[0m23:13:38.498258 [debug] [Thread-2 (]: Began executing node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_capacity_mw.99da3f1aee
+[0m23:13:38.498417 [debug] [Thread-1 (]: Began executing node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_latitude.39a5e4bd77
+[0m23:13:38.498611 [debug] [Thread-4 (]: Began running node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_longitude.cd4e41fcc9
+[0m23:13:38.498803 [debug] [Thread-3 (]: Began running node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_primary_fuel.8ffab0a245
+[0m23:13:38.499142 [debug] [Thread-2 (]: Finished running node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_capacity_mw.99da3f1aee
+[0m23:13:38.499409 [debug] [Thread-1 (]: Finished running node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_latitude.39a5e4bd77
+[0m23:13:38.499585 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_gppd_idnr.4fda9b7d91, now test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_longitude.cd4e41fcc9)
+[0m23:13:38.499756 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_country.334463d14c, now test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_primary_fuel.8ffab0a245)
+[0m23:13:38.499941 [debug] [Thread-2 (]: Began running node test.dbt_global_power_plant_database.source_unique_global_power_plant_database_global_power_plant_database_gppd_idnr.b24db2fb16
+[0m23:13:38.500114 [debug] [Thread-1 (]: Began running node model.dbt_global_power_plant_database.stg_global_power_plants
+[0m23:13:38.500292 [debug] [Thread-4 (]: Began compiling node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_longitude.cd4e41fcc9
+[0m23:13:38.500461 [debug] [Thread-3 (]: Began compiling node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_primary_fuel.8ffab0a245
+[0m23:13:38.500626 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_capacity_mw.99da3f1aee, now test.dbt_global_power_plant_database.source_unique_global_power_plant_database_global_power_plant_database_gppd_idnr.b24db2fb16)
+[0m23:13:38.500795 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_latitude.39a5e4bd77, now model.dbt_global_power_plant_database.stg_global_power_plants)
+[0m23:13:38.502938 [debug] [Thread-4 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_longitude.cd4e41fcc9"
+[0m23:13:38.504835 [debug] [Thread-3 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_primary_fuel.8ffab0a245"
+[0m23:13:38.505048 [debug] [Thread-2 (]: Began compiling node test.dbt_global_power_plant_database.source_unique_global_power_plant_database_global_power_plant_database_gppd_idnr.b24db2fb16
+[0m23:13:38.505248 [debug] [Thread-1 (]: Began compiling node model.dbt_global_power_plant_database.stg_global_power_plants
+[0m23:13:38.509148 [debug] [Thread-2 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.source_unique_global_power_plant_database_global_power_plant_database_gppd_idnr.b24db2fb16"
+[0m23:13:38.510593 [debug] [Thread-1 (]: Writing injected SQL for node "model.dbt_global_power_plant_database.stg_global_power_plants"
+[0m23:13:38.510900 [debug] [Thread-3 (]: Began executing node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_primary_fuel.8ffab0a245
+[0m23:13:38.511164 [debug] [Thread-4 (]: Began executing node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_longitude.cd4e41fcc9
+[0m23:13:38.511519 [debug] [Thread-3 (]: Finished running node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_primary_fuel.8ffab0a245
+[0m23:13:38.511687 [debug] [Thread-2 (]: Began executing node test.dbt_global_power_plant_database.source_unique_global_power_plant_database_global_power_plant_database_gppd_idnr.b24db2fb16
+[0m23:13:38.511966 [debug] [Thread-4 (]: Finished running node test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_longitude.cd4e41fcc9
+[0m23:13:38.512214 [debug] [Thread-1 (]: Began executing node model.dbt_global_power_plant_database.stg_global_power_plants
+[0m23:13:38.512470 [debug] [Thread-2 (]: Finished running node test.dbt_global_power_plant_database.source_unique_global_power_plant_database_global_power_plant_database_gppd_idnr.b24db2fb16
+[0m23:13:38.512803 [debug] [Thread-1 (]: Finished running node model.dbt_global_power_plant_database.stg_global_power_plants
+[0m23:13:38.513190 [debug] [Thread-3 (]: Began running node model.dbt_global_power_plant_database.int_plants_enriched
+[0m23:13:38.513388 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_primary_fuel.8ffab0a245, now model.dbt_global_power_plant_database.int_plants_enriched)
+[0m23:13:38.513595 [debug] [Thread-4 (]: Began running node model.dbt_global_power_plant_database.power_plant_summary
+[0m23:13:38.513753 [debug] [Thread-3 (]: Began compiling node model.dbt_global_power_plant_database.int_plants_enriched
+[0m23:13:38.513919 [debug] [Thread-2 (]: Began running node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_capacity_mw.9780b546a6
+[0m23:13:38.514089 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.source_not_null_global_power_plant_database_global_power_plant_database_longitude.cd4e41fcc9, now model.dbt_global_power_plant_database.power_plant_summary)
+[0m23:13:38.514265 [debug] [Thread-1 (]: Began running node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_country_code.5020aa7e96
+[0m23:13:38.516158 [debug] [Thread-3 (]: Writing injected SQL for node "model.dbt_global_power_plant_database.int_plants_enriched"
+[0m23:13:38.516368 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.source_unique_global_power_plant_database_global_power_plant_database_gppd_idnr.b24db2fb16, now test.dbt_global_power_plant_database.not_null_stg_global_power_plants_capacity_mw.9780b546a6)
+[0m23:13:38.516559 [debug] [Thread-4 (]: Began compiling node model.dbt_global_power_plant_database.power_plant_summary
+[0m23:13:38.516735 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.dbt_global_power_plant_database.stg_global_power_plants, now test.dbt_global_power_plant_database.not_null_stg_global_power_plants_country_code.5020aa7e96)
+[0m23:13:38.516940 [debug] [Thread-2 (]: Began compiling node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_capacity_mw.9780b546a6
+[0m23:13:38.518241 [debug] [Thread-4 (]: Writing injected SQL for node "model.dbt_global_power_plant_database.power_plant_summary"
+[0m23:13:38.518454 [debug] [Thread-1 (]: Began compiling node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_country_code.5020aa7e96
+[0m23:13:38.520346 [debug] [Thread-2 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.not_null_stg_global_power_plants_capacity_mw.9780b546a6"
+[0m23:13:38.522341 [debug] [Thread-1 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.not_null_stg_global_power_plants_country_code.5020aa7e96"
+[0m23:13:38.522593 [debug] [Thread-3 (]: Began executing node model.dbt_global_power_plant_database.int_plants_enriched
+[0m23:13:38.523053 [debug] [Thread-3 (]: Finished running node model.dbt_global_power_plant_database.int_plants_enriched
+[0m23:13:38.523269 [debug] [Thread-3 (]: Began running node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_latitude.3ee40a962f
+[0m23:13:38.523461 [debug] [Thread-4 (]: Began executing node model.dbt_global_power_plant_database.power_plant_summary
+[0m23:13:38.523691 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.dbt_global_power_plant_database.int_plants_enriched, now test.dbt_global_power_plant_database.not_null_stg_global_power_plants_latitude.3ee40a962f)
+[0m23:13:38.524071 [debug] [Thread-4 (]: Finished running node model.dbt_global_power_plant_database.power_plant_summary
+[0m23:13:38.524282 [debug] [Thread-3 (]: Began compiling node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_latitude.3ee40a962f
+[0m23:13:38.524465 [debug] [Thread-1 (]: Began executing node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_country_code.5020aa7e96
+[0m23:13:38.524639 [debug] [Thread-2 (]: Began executing node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_capacity_mw.9780b546a6
+[0m23:13:38.524812 [debug] [Thread-4 (]: Began running node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_longitude.88f2429366
+[0m23:13:38.526621 [debug] [Thread-3 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.not_null_stg_global_power_plants_latitude.3ee40a962f"
+[0m23:13:38.526940 [debug] [Thread-1 (]: Finished running node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_country_code.5020aa7e96
+[0m23:13:38.527234 [debug] [Thread-2 (]: Finished running node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_capacity_mw.9780b546a6
+[0m23:13:38.527414 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.dbt_global_power_plant_database.power_plant_summary, now test.dbt_global_power_plant_database.not_null_stg_global_power_plants_longitude.88f2429366)
+[0m23:13:38.527637 [debug] [Thread-1 (]: Began running node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_power_plant_id.1b79733131
+[0m23:13:38.527844 [debug] [Thread-2 (]: Began running node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_primary_fuel.3c50a0297f
+[0m23:13:38.528039 [debug] [Thread-4 (]: Began compiling node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_longitude.88f2429366
+[0m23:13:38.528244 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.not_null_stg_global_power_plants_country_code.5020aa7e96, now test.dbt_global_power_plant_database.not_null_stg_global_power_plants_power_plant_id.1b79733131)
+[0m23:13:38.528476 [debug] [Thread-3 (]: Began executing node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_latitude.3ee40a962f
+[0m23:13:38.528658 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.not_null_stg_global_power_plants_capacity_mw.9780b546a6, now test.dbt_global_power_plant_database.not_null_stg_global_power_plants_primary_fuel.3c50a0297f)
+[0m23:13:38.530540 [debug] [Thread-4 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.not_null_stg_global_power_plants_longitude.88f2429366"
+[0m23:13:38.530751 [debug] [Thread-1 (]: Began compiling node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_power_plant_id.1b79733131
+[0m23:13:38.531065 [debug] [Thread-3 (]: Finished running node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_latitude.3ee40a962f
+[0m23:13:38.531247 [debug] [Thread-2 (]: Began compiling node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_primary_fuel.3c50a0297f
+[0m23:13:38.533026 [debug] [Thread-1 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.not_null_stg_global_power_plants_power_plant_id.1b79733131"
+[0m23:13:38.533250 [debug] [Thread-3 (]: Began running node test.dbt_global_power_plant_database.positive_capacity_stg_global_power_plants_capacity_mw.14d1f374e0
+[0m23:13:38.534960 [debug] [Thread-2 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.not_null_stg_global_power_plants_primary_fuel.3c50a0297f"
+[0m23:13:38.535221 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.not_null_stg_global_power_plants_latitude.3ee40a962f, now test.dbt_global_power_plant_database.positive_capacity_stg_global_power_plants_capacity_mw.14d1f374e0)
+[0m23:13:38.535407 [debug] [Thread-4 (]: Began executing node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_longitude.88f2429366
+[0m23:13:38.535616 [debug] [Thread-3 (]: Began compiling node test.dbt_global_power_plant_database.positive_capacity_stg_global_power_plants_capacity_mw.14d1f374e0
+[0m23:13:38.535780 [debug] [Thread-1 (]: Began executing node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_power_plant_id.1b79733131
+[0m23:13:38.536145 [debug] [Thread-4 (]: Finished running node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_longitude.88f2429366
+[0m23:13:38.539135 [debug] [Thread-3 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.positive_capacity_stg_global_power_plants_capacity_mw.14d1f374e0"
+[0m23:13:38.539580 [debug] [Thread-1 (]: Finished running node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_power_plant_id.1b79733131
+[0m23:13:38.539814 [debug] [Thread-4 (]: Began running node test.dbt_global_power_plant_database.unique_stg_global_power_plants_power_plant_id.72317068f8
+[0m23:13:38.539999 [debug] [Thread-2 (]: Began executing node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_primary_fuel.3c50a0297f
+[0m23:13:38.540261 [debug] [Thread-1 (]: Began running node test.dbt_global_power_plant_database.valid_commissioning_year_stg_global_power_plants_commissioning_year.76a38787f6
+[0m23:13:38.540483 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.not_null_stg_global_power_plants_longitude.88f2429366, now test.dbt_global_power_plant_database.unique_stg_global_power_plants_power_plant_id.72317068f8)
+[0m23:13:38.540853 [debug] [Thread-2 (]: Finished running node test.dbt_global_power_plant_database.not_null_stg_global_power_plants_primary_fuel.3c50a0297f
+[0m23:13:38.541050 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.not_null_stg_global_power_plants_power_plant_id.1b79733131, now test.dbt_global_power_plant_database.valid_commissioning_year_stg_global_power_plants_commissioning_year.76a38787f6)
+[0m23:13:38.541232 [debug] [Thread-3 (]: Began executing node test.dbt_global_power_plant_database.positive_capacity_stg_global_power_plants_capacity_mw.14d1f374e0
+[0m23:13:38.541409 [debug] [Thread-4 (]: Began compiling node test.dbt_global_power_plant_database.unique_stg_global_power_plants_power_plant_id.72317068f8
+[0m23:13:38.541595 [debug] [Thread-2 (]: Began running node test.dbt_global_power_plant_database.valid_latitude_stg_global_power_plants_latitude.a412482619
+[0m23:13:38.541772 [debug] [Thread-1 (]: Began compiling node test.dbt_global_power_plant_database.valid_commissioning_year_stg_global_power_plants_commissioning_year.76a38787f6
+[0m23:13:38.542046 [debug] [Thread-3 (]: Finished running node test.dbt_global_power_plant_database.positive_capacity_stg_global_power_plants_capacity_mw.14d1f374e0
+[0m23:13:38.544047 [debug] [Thread-4 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.unique_stg_global_power_plants_power_plant_id.72317068f8"
+[0m23:13:38.544261 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.not_null_stg_global_power_plants_primary_fuel.3c50a0297f, now test.dbt_global_power_plant_database.valid_latitude_stg_global_power_plants_latitude.a412482619)
+[0m23:13:38.546481 [debug] [Thread-1 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.valid_commissioning_year_stg_global_power_plants_commissioning_year.76a38787f6"
+[0m23:13:38.546720 [debug] [Thread-3 (]: Began running node test.dbt_global_power_plant_database.valid_longitude_stg_global_power_plants_longitude.894508d93c
+[0m23:13:38.546973 [debug] [Thread-2 (]: Began compiling node test.dbt_global_power_plant_database.valid_latitude_stg_global_power_plants_latitude.a412482619
+[0m23:13:38.547216 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.positive_capacity_stg_global_power_plants_capacity_mw.14d1f374e0, now test.dbt_global_power_plant_database.valid_longitude_stg_global_power_plants_longitude.894508d93c)
+[0m23:13:38.549400 [debug] [Thread-2 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.valid_latitude_stg_global_power_plants_latitude.a412482619"
+[0m23:13:38.549633 [debug] [Thread-4 (]: Began executing node test.dbt_global_power_plant_database.unique_stg_global_power_plants_power_plant_id.72317068f8
+[0m23:13:38.549805 [debug] [Thread-3 (]: Began compiling node test.dbt_global_power_plant_database.valid_longitude_stg_global_power_plants_longitude.894508d93c
+[0m23:13:38.549988 [debug] [Thread-1 (]: Began executing node test.dbt_global_power_plant_database.valid_commissioning_year_stg_global_power_plants_commissioning_year.76a38787f6
+[0m23:13:38.550332 [debug] [Thread-4 (]: Finished running node test.dbt_global_power_plant_database.unique_stg_global_power_plants_power_plant_id.72317068f8
+[0m23:13:38.552396 [debug] [Thread-3 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.valid_longitude_stg_global_power_plants_longitude.894508d93c"
+[0m23:13:38.552755 [debug] [Thread-1 (]: Finished running node test.dbt_global_power_plant_database.valid_commissioning_year_stg_global_power_plants_commissioning_year.76a38787f6
+[0m23:13:38.552949 [debug] [Thread-4 (]: Began running node model.dbt_global_power_plant_database.int_generation_unpivoted
+[0m23:13:38.553121 [debug] [Thread-2 (]: Began executing node test.dbt_global_power_plant_database.valid_latitude_stg_global_power_plants_latitude.a412482619
+[0m23:13:38.553354 [debug] [Thread-1 (]: Began running node test.dbt_global_power_plant_database.accepted_values_int_plants_enriched_fuel_category__Renewable__Nuclear__Fossil__Other__Unknown.78180286d3
+[0m23:13:38.553552 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.unique_stg_global_power_plants_power_plant_id.72317068f8, now model.dbt_global_power_plant_database.int_generation_unpivoted)
+[0m23:13:38.553878 [debug] [Thread-2 (]: Finished running node test.dbt_global_power_plant_database.valid_latitude_stg_global_power_plants_latitude.a412482619
+[0m23:13:38.554039 [debug] [Thread-3 (]: Began executing node test.dbt_global_power_plant_database.valid_longitude_stg_global_power_plants_longitude.894508d93c
+[0m23:13:38.554218 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.valid_commissioning_year_stg_global_power_plants_commissioning_year.76a38787f6, now test.dbt_global_power_plant_database.accepted_values_int_plants_enriched_fuel_category__Renewable__Nuclear__Fossil__Other__Unknown.78180286d3)
+[0m23:13:38.554397 [debug] [Thread-4 (]: Began compiling node model.dbt_global_power_plant_database.int_generation_unpivoted
+[0m23:13:38.554578 [debug] [Thread-2 (]: Began running node test.dbt_global_power_plant_database.not_null_int_plants_enriched_fuel_category.537e081876
+[0m23:13:38.554864 [debug] [Thread-3 (]: Finished running node test.dbt_global_power_plant_database.valid_longitude_stg_global_power_plants_longitude.894508d93c
+[0m23:13:38.555036 [debug] [Thread-1 (]: Began compiling node test.dbt_global_power_plant_database.accepted_values_int_plants_enriched_fuel_category__Renewable__Nuclear__Fossil__Other__Unknown.78180286d3
+[0m23:13:38.556544 [debug] [Thread-4 (]: Writing injected SQL for node "model.dbt_global_power_plant_database.int_generation_unpivoted"
+[0m23:13:38.556758 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.valid_latitude_stg_global_power_plants_latitude.a412482619, now test.dbt_global_power_plant_database.not_null_int_plants_enriched_fuel_category.537e081876)
+[0m23:13:38.556961 [debug] [Thread-3 (]: Began running node test.dbt_global_power_plant_database.not_null_int_plants_enriched_power_plant_id.27c338de59
+[0m23:13:38.561826 [debug] [Thread-1 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.accepted_values_int_plants_enriched_fuel_category__Renewable__Nuclear__Fossil__Other__Unknown.78180286d3"
+[0m23:13:38.562132 [debug] [Thread-2 (]: Began compiling node test.dbt_global_power_plant_database.not_null_int_plants_enriched_fuel_category.537e081876
+[0m23:13:38.562351 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.valid_longitude_stg_global_power_plants_longitude.894508d93c, now test.dbt_global_power_plant_database.not_null_int_plants_enriched_power_plant_id.27c338de59)
+[0m23:13:38.564226 [debug] [Thread-2 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.not_null_int_plants_enriched_fuel_category.537e081876"
+[0m23:13:38.564460 [debug] [Thread-3 (]: Began compiling node test.dbt_global_power_plant_database.not_null_int_plants_enriched_power_plant_id.27c338de59
+[0m23:13:38.564706 [debug] [Thread-1 (]: Began executing node test.dbt_global_power_plant_database.accepted_values_int_plants_enriched_fuel_category__Renewable__Nuclear__Fossil__Other__Unknown.78180286d3
+[0m23:13:38.564902 [debug] [Thread-4 (]: Began executing node model.dbt_global_power_plant_database.int_generation_unpivoted
+[0m23:13:38.566667 [debug] [Thread-3 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.not_null_int_plants_enriched_power_plant_id.27c338de59"
+[0m23:13:38.567019 [debug] [Thread-1 (]: Finished running node test.dbt_global_power_plant_database.accepted_values_int_plants_enriched_fuel_category__Renewable__Nuclear__Fossil__Other__Unknown.78180286d3
+[0m23:13:38.567348 [debug] [Thread-4 (]: Finished running node model.dbt_global_power_plant_database.int_generation_unpivoted
+[0m23:13:38.567540 [debug] [Thread-2 (]: Began executing node test.dbt_global_power_plant_database.not_null_int_plants_enriched_fuel_category.537e081876
+[0m23:13:38.567749 [debug] [Thread-1 (]: Began running node test.dbt_global_power_plant_database.unique_int_plants_enriched_power_plant_id.c8a29ca789
+[0m23:13:38.568065 [debug] [Thread-4 (]: Began running node model.dbt_global_power_plant_database.int_annual_plant_metrics
+[0m23:13:38.568337 [debug] [Thread-2 (]: Finished running node test.dbt_global_power_plant_database.not_null_int_plants_enriched_fuel_category.537e081876
+[0m23:13:38.568491 [debug] [Thread-3 (]: Began executing node test.dbt_global_power_plant_database.not_null_int_plants_enriched_power_plant_id.27c338de59
+[0m23:13:38.568669 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.accepted_values_int_plants_enriched_fuel_category__Renewable__Nuclear__Fossil__Other__Unknown.78180286d3, now test.dbt_global_power_plant_database.unique_int_plants_enriched_power_plant_id.c8a29ca789)
+[0m23:13:38.568858 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.dbt_global_power_plant_database.int_generation_unpivoted, now model.dbt_global_power_plant_database.int_annual_plant_metrics)
+[0m23:13:38.569048 [debug] [Thread-2 (]: Began running node test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_data_source_type.923f9e131d
+[0m23:13:38.569326 [debug] [Thread-3 (]: Finished running node test.dbt_global_power_plant_database.not_null_int_plants_enriched_power_plant_id.27c338de59
+[0m23:13:38.569491 [debug] [Thread-1 (]: Began compiling node test.dbt_global_power_plant_database.unique_int_plants_enriched_power_plant_id.c8a29ca789
+[0m23:13:38.569664 [debug] [Thread-4 (]: Began compiling node model.dbt_global_power_plant_database.int_annual_plant_metrics
+[0m23:13:38.569844 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.not_null_int_plants_enriched_fuel_category.537e081876, now test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_data_source_type.923f9e131d)
+[0m23:13:38.570018 [debug] [Thread-3 (]: Began running node test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_generation_gwh.dafc237472
+[0m23:13:38.571793 [debug] [Thread-1 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.unique_int_plants_enriched_power_plant_id.c8a29ca789"
+[0m23:13:38.573547 [debug] [Thread-4 (]: Writing injected SQL for node "model.dbt_global_power_plant_database.int_annual_plant_metrics"
+[0m23:13:38.573779 [debug] [Thread-2 (]: Began compiling node test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_data_source_type.923f9e131d
+[0m23:13:38.574014 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.not_null_int_plants_enriched_power_plant_id.27c338de59, now test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_generation_gwh.dafc237472)
+[0m23:13:38.577076 [debug] [Thread-2 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_data_source_type.923f9e131d"
+[0m23:13:38.577401 [debug] [Thread-3 (]: Began compiling node test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_generation_gwh.dafc237472
+[0m23:13:38.577654 [debug] [Thread-1 (]: Began executing node test.dbt_global_power_plant_database.unique_int_plants_enriched_power_plant_id.c8a29ca789
+[0m23:13:38.577848 [debug] [Thread-4 (]: Began executing node model.dbt_global_power_plant_database.int_annual_plant_metrics
+[0m23:13:38.579654 [debug] [Thread-3 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_generation_gwh.dafc237472"
+[0m23:13:38.580027 [debug] [Thread-1 (]: Finished running node test.dbt_global_power_plant_database.unique_int_plants_enriched_power_plant_id.c8a29ca789
+[0m23:13:38.580336 [debug] [Thread-4 (]: Finished running node model.dbt_global_power_plant_database.int_annual_plant_metrics
+[0m23:13:38.580599 [debug] [Thread-1 (]: Began running node test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_power_plant_id.39a720c641
+[0m23:13:38.580883 [debug] [Thread-4 (]: Began running node test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_report_year.1c0c7dd80c
+[0m23:13:38.581114 [debug] [Thread-3 (]: Began executing node test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_generation_gwh.dafc237472
+[0m23:13:38.581316 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.unique_int_plants_enriched_power_plant_id.c8a29ca789, now test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_power_plant_id.39a720c641)
+[0m23:13:38.581579 [debug] [Thread-2 (]: Began executing node test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_data_source_type.923f9e131d
+[0m23:13:38.581796 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.dbt_global_power_plant_database.int_annual_plant_metrics, now test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_report_year.1c0c7dd80c)
+[0m23:13:38.582095 [debug] [Thread-3 (]: Finished running node test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_generation_gwh.dafc237472
+[0m23:13:38.582270 [debug] [Thread-1 (]: Began compiling node test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_power_plant_id.39a720c641
+[0m23:13:38.582558 [debug] [Thread-2 (]: Finished running node test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_data_source_type.923f9e131d
+[0m23:13:38.582730 [debug] [Thread-4 (]: Began compiling node test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_report_year.1c0c7dd80c
+[0m23:13:38.582933 [debug] [Thread-3 (]: Began running node model.dbt_global_power_plant_database.int_country_metrics
+[0m23:13:38.584752 [debug] [Thread-1 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_power_plant_id.39a720c641"
+[0m23:13:38.584986 [debug] [Thread-2 (]: Began running node test.dbt_global_power_plant_database.generation_trend_plausible_int_annual_plant_metrics_generation_yoy_growth_pct__generation_gwh__report_year__generation_yoy_growth_pct.b5d6e52b29
+[0m23:13:38.586932 [debug] [Thread-4 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_report_year.1c0c7dd80c"
+[0m23:13:38.587207 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_generation_gwh.dafc237472, now model.dbt_global_power_plant_database.int_country_metrics)
+[0m23:13:38.587446 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_data_source_type.923f9e131d, now test.dbt_global_power_plant_database.generation_trend_plausible_int_annual_plant_metrics_generation_yoy_growth_pct__generation_gwh__report_year__generation_yoy_growth_pct.b5d6e52b29)
+[0m23:13:38.587677 [debug] [Thread-3 (]: Began compiling node model.dbt_global_power_plant_database.int_country_metrics
+[0m23:13:38.587873 [debug] [Thread-2 (]: Began compiling node test.dbt_global_power_plant_database.generation_trend_plausible_int_annual_plant_metrics_generation_yoy_growth_pct__generation_gwh__report_year__generation_yoy_growth_pct.b5d6e52b29
+[0m23:13:38.589354 [debug] [Thread-3 (]: Writing injected SQL for node "model.dbt_global_power_plant_database.int_country_metrics"
+[0m23:13:38.591181 [debug] [Thread-2 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.generation_trend_plausible_int_annual_plant_metrics_generation_yoy_growth_pct__generation_gwh__report_year__generation_yoy_growth_pct.b5d6e52b29"
+[0m23:13:38.591393 [debug] [Thread-4 (]: Began executing node test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_report_year.1c0c7dd80c
+[0m23:13:38.591581 [debug] [Thread-1 (]: Began executing node test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_power_plant_id.39a720c641
+[0m23:13:38.592000 [debug] [Thread-4 (]: Finished running node test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_report_year.1c0c7dd80c
+[0m23:13:38.592292 [debug] [Thread-1 (]: Finished running node test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_power_plant_id.39a720c641
+[0m23:13:38.592533 [debug] [Thread-4 (]: Began running node test.dbt_global_power_plant_database.not_null_int_annual_plant_metrics_power_plant_id.d9f90c2a32
+[0m23:13:38.592716 [debug] [Thread-3 (]: Began executing node model.dbt_global_power_plant_database.int_country_metrics
+[0m23:13:38.592931 [debug] [Thread-2 (]: Began executing node test.dbt_global_power_plant_database.generation_trend_plausible_int_annual_plant_metrics_generation_yoy_growth_pct__generation_gwh__report_year__generation_yoy_growth_pct.b5d6e52b29
+[0m23:13:38.593200 [debug] [Thread-1 (]: Began running node test.dbt_global_power_plant_database.not_null_int_annual_plant_metrics_report_year.dd80ca56ad
+[0m23:13:38.593516 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_report_year.1c0c7dd80c, now test.dbt_global_power_plant_database.not_null_int_annual_plant_metrics_power_plant_id.d9f90c2a32)
+[0m23:13:38.593911 [debug] [Thread-3 (]: Finished running node model.dbt_global_power_plant_database.int_country_metrics
+[0m23:13:38.594246 [debug] [Thread-2 (]: Finished running node test.dbt_global_power_plant_database.generation_trend_plausible_int_annual_plant_metrics_generation_yoy_growth_pct__generation_gwh__report_year__generation_yoy_growth_pct.b5d6e52b29
+[0m23:13:38.594465 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.not_null_int_generation_unpivoted_power_plant_id.39a720c641, now test.dbt_global_power_plant_database.not_null_int_annual_plant_metrics_report_year.dd80ca56ad)
+[0m23:13:38.594668 [debug] [Thread-4 (]: Began compiling node test.dbt_global_power_plant_database.not_null_int_annual_plant_metrics_power_plant_id.d9f90c2a32
+[0m23:13:38.594994 [debug] [Thread-3 (]: Began running node model.dbt_global_power_plant_database.mart_country_fuel_summary
+[0m23:13:38.595166 [debug] [Thread-1 (]: Began compiling node test.dbt_global_power_plant_database.not_null_int_annual_plant_metrics_report_year.dd80ca56ad
+[0m23:13:38.595351 [debug] [Thread-2 (]: Began running node test.dbt_global_power_plant_database.not_null_int_country_metrics_country_code.18a570e85a
+[0m23:13:38.597344 [debug] [Thread-4 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.not_null_int_annual_plant_metrics_power_plant_id.d9f90c2a32"
+[0m23:13:38.597565 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.dbt_global_power_plant_database.int_country_metrics, now model.dbt_global_power_plant_database.mart_country_fuel_summary)
+[0m23:13:38.599347 [debug] [Thread-1 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.not_null_int_annual_plant_metrics_report_year.dd80ca56ad"
+[0m23:13:38.599606 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.generation_trend_plausible_int_annual_plant_metrics_generation_yoy_growth_pct__generation_gwh__report_year__generation_yoy_growth_pct.b5d6e52b29, now test.dbt_global_power_plant_database.not_null_int_country_metrics_country_code.18a570e85a)
+[0m23:13:38.599837 [debug] [Thread-3 (]: Began compiling node model.dbt_global_power_plant_database.mart_country_fuel_summary
+[0m23:13:38.600052 [debug] [Thread-2 (]: Began compiling node test.dbt_global_power_plant_database.not_null_int_country_metrics_country_code.18a570e85a
+[0m23:13:38.601354 [debug] [Thread-3 (]: Writing injected SQL for node "model.dbt_global_power_plant_database.mart_country_fuel_summary"
+[0m23:13:38.603148 [debug] [Thread-2 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.not_null_int_country_metrics_country_code.18a570e85a"
+[0m23:13:38.603445 [debug] [Thread-4 (]: Began executing node test.dbt_global_power_plant_database.not_null_int_annual_plant_metrics_power_plant_id.d9f90c2a32
+[0m23:13:38.603625 [debug] [Thread-1 (]: Began executing node test.dbt_global_power_plant_database.not_null_int_annual_plant_metrics_report_year.dd80ca56ad
+[0m23:13:38.603938 [debug] [Thread-4 (]: Finished running node test.dbt_global_power_plant_database.not_null_int_annual_plant_metrics_power_plant_id.d9f90c2a32
+[0m23:13:38.604268 [debug] [Thread-1 (]: Finished running node test.dbt_global_power_plant_database.not_null_int_annual_plant_metrics_report_year.dd80ca56ad
+[0m23:13:38.604447 [debug] [Thread-2 (]: Began executing node test.dbt_global_power_plant_database.not_null_int_country_metrics_country_code.18a570e85a
+[0m23:13:38.604635 [debug] [Thread-4 (]: Began running node test.dbt_global_power_plant_database.not_null_int_country_metrics_report_year.ea7a7fc5e7
+[0m23:13:38.604824 [debug] [Thread-3 (]: Began executing node model.dbt_global_power_plant_database.mart_country_fuel_summary
+[0m23:13:38.605135 [debug] [Thread-2 (]: Finished running node test.dbt_global_power_plant_database.not_null_int_country_metrics_country_code.18a570e85a
+[0m23:13:38.605330 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.not_null_int_annual_plant_metrics_power_plant_id.d9f90c2a32, now test.dbt_global_power_plant_database.not_null_int_country_metrics_report_year.ea7a7fc5e7)
+[0m23:13:38.605616 [debug] [Thread-3 (]: Finished running node model.dbt_global_power_plant_database.mart_country_fuel_summary
+[0m23:13:38.605985 [debug] [Thread-4 (]: Began compiling node test.dbt_global_power_plant_database.not_null_int_country_metrics_report_year.ea7a7fc5e7
+[0m23:13:38.609359 [debug] [Thread-4 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.not_null_int_country_metrics_report_year.ea7a7fc5e7"
+[0m23:13:38.609675 [debug] [Thread-1 (]: Began running node test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_country_code.7c00d0a1ca
+[0m23:13:38.609896 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.not_null_int_annual_plant_metrics_report_year.dd80ca56ad, now test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_country_code.7c00d0a1ca)
+[0m23:13:38.610095 [debug] [Thread-2 (]: Began running node test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_country_total_capacity_mw.58eecd0c3f
+[0m23:13:38.610266 [debug] [Thread-1 (]: Began compiling node test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_country_code.7c00d0a1ca
+[0m23:13:38.610445 [debug] [Thread-3 (]: Began running node test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_report_year.f5b314dfb3
+[0m23:13:38.610639 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.not_null_int_country_metrics_country_code.18a570e85a, now test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_country_total_capacity_mw.58eecd0c3f)
+[0m23:13:38.612570 [debug] [Thread-1 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_country_code.7c00d0a1ca"
+[0m23:13:38.612817 [debug] [Thread-4 (]: Began executing node test.dbt_global_power_plant_database.not_null_int_country_metrics_report_year.ea7a7fc5e7
+[0m23:13:38.613016 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.dbt_global_power_plant_database.mart_country_fuel_summary, now test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_report_year.f5b314dfb3)
+[0m23:13:38.613209 [debug] [Thread-2 (]: Began compiling node test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_country_total_capacity_mw.58eecd0c3f
+[0m23:13:38.613553 [debug] [Thread-4 (]: Finished running node test.dbt_global_power_plant_database.not_null_int_country_metrics_report_year.ea7a7fc5e7
+[0m23:13:38.613738 [debug] [Thread-3 (]: Began compiling node test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_report_year.f5b314dfb3
+[0m23:13:38.615582 [debug] [Thread-2 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_country_total_capacity_mw.58eecd0c3f"
+[0m23:13:38.615811 [debug] [Thread-4 (]: Began running node test.dbt_global_power_plant_database.renewable_share_valid_mart_country_fuel_summary_country_total_capacity_mw__renewable_capacity_pct__renewable_capacity_mw__renewable_capacity_pct.d9ac6c8381
+[0m23:13:38.617540 [debug] [Thread-3 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_report_year.f5b314dfb3"
+[0m23:13:38.617798 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.dbt_global_power_plant_database.not_null_int_country_metrics_report_year.ea7a7fc5e7, now test.dbt_global_power_plant_database.renewable_share_valid_mart_country_fuel_summary_country_total_capacity_mw__renewable_capacity_pct__renewable_capacity_mw__renewable_capacity_pct.d9ac6c8381)
+[0m23:13:38.618086 [debug] [Thread-1 (]: Began executing node test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_country_code.7c00d0a1ca
+[0m23:13:38.618261 [debug] [Thread-2 (]: Began executing node test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_country_total_capacity_mw.58eecd0c3f
+[0m23:13:38.618426 [debug] [Thread-4 (]: Began compiling node test.dbt_global_power_plant_database.renewable_share_valid_mart_country_fuel_summary_country_total_capacity_mw__renewable_capacity_pct__renewable_capacity_mw__renewable_capacity_pct.d9ac6c8381
+[0m23:13:38.618737 [debug] [Thread-1 (]: Finished running node test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_country_code.7c00d0a1ca
+[0m23:13:38.618909 [debug] [Thread-3 (]: Began executing node test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_report_year.f5b314dfb3
+[0m23:13:38.619201 [debug] [Thread-2 (]: Finished running node test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_country_total_capacity_mw.58eecd0c3f
+[0m23:13:38.620968 [debug] [Thread-4 (]: Writing injected SQL for node "test.dbt_global_power_plant_database.renewable_share_valid_mart_country_fuel_summary_country_total_capacity_mw__renewable_capacity_pct__renewable_capacity_mw__renewable_capacity_pct.d9ac6c8381"
+[0m23:13:38.621328 [debug] [Thread-3 (]: Finished running node test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_report_year.f5b314dfb3
+[0m23:13:38.621671 [debug] [Thread-4 (]: Began executing node test.dbt_global_power_plant_database.renewable_share_valid_mart_country_fuel_summary_country_total_capacity_mw__renewable_capacity_pct__renewable_capacity_mw__renewable_capacity_pct.d9ac6c8381
+[0m23:13:38.621972 [debug] [Thread-4 (]: Finished running node test.dbt_global_power_plant_database.renewable_share_valid_mart_country_fuel_summary_country_total_capacity_mw__renewable_capacity_pct__renewable_capacity_mw__renewable_capacity_pct.d9ac6c8381
+[0m23:13:38.622511 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m23:13:38.622671 [debug] [MainThread]: Connection 'test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_country_code.7c00d0a1ca' was properly closed.
+[0m23:13:38.622805 [debug] [MainThread]: Connection 'test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_country_total_capacity_mw.58eecd0c3f' was properly closed.
+[0m23:13:38.622927 [debug] [MainThread]: Connection 'test.dbt_global_power_plant_database.not_null_mart_country_fuel_summary_report_year.f5b314dfb3' was properly closed.
+[0m23:13:38.623052 [debug] [MainThread]: Connection 'test.dbt_global_power_plant_database.renewable_share_valid_mart_country_fuel_summary_country_total_capacity_mw__renewable_capacity_pct__renewable_capacity_mw__renewable_capacity_pct.d9ac6c8381' was properly closed.
+[0m23:13:38.625186 [debug] [MainThread]: Command end result
+[0m23:13:38.639997 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/phu/repos/dbt-global-power-plant-database/target/manifest.json
+[0m23:13:38.641103 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/phu/repos/dbt-global-power-plant-database/target/semantic_manifest.json
+[0m23:13:38.645466 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/phu/repos/dbt-global-power-plant-database/target/run_results.json
+[0m23:13:38.645875 [debug] [MainThread]: Resource report: {"command_name": "compile", "command_success": true, "command_wall_clock_time": 0.88643414, "process_in_blocks": "0", "process_kernel_time": 0.234512, "process_mem_max_rss": "141721600", "process_out_blocks": "0", "process_user_time": 1.350925}
+[0m23:13:38.646109 [debug] [MainThread]: Command `dbt compile` succeeded at 23:13:38.646068 after 0.89 seconds
+[0m23:13:38.646300 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104453590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d5906e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d590710>]}
+[0m23:13:38.646478 [debug] [MainThread]: Flushing usage events
+[0m23:13:40.192114 [debug] [MainThread]: An error was encountered while trying to flush usage events
