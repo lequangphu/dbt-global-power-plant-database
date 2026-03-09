@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: int_plants_enriched
+    description: "Intermediate model that enriches power plant data with derived attributes including fuel category, plant age, and quality flags."
+    columns:
+      - name: power_plant_id
+        description: "Unique identifier for the power plant"
+        tests:
+          - unique
+          - not_null
+      - name: fuel_category
+        description: "Classification of fuel type: Renewable, Nuclear, Fossil, Other, or Unknown"
+        tests:
+          - not_null
+      - name: plant_age_years
+        description: "Age of plant in years (current year - commissioning year)"
+      - name: has_estimated_generation
+        description: "True if generation data is estimated rather than reported"
+      - name: has_valid_capacity
+        description: "True if capacity_mw is greater than 0"
+      - name: data_quality_score
+        description: "Percentage of critical fields that have values (0-100)"

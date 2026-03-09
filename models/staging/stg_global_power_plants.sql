@@ -34,35 +34,35 @@ casted as (
         -- Location
         country as country_code,
         country_long as country_name,
-        try_cast(latitude as numeric) as latitude,
-        try_cast(longitude as numeric) as longitude,
+        latitude::numeric as latitude,
+        longitude::numeric as longitude,
         geolocation_source,
 
         -- Plant characteristics
-        try_cast(capacity_mw as numeric) as capacity_mw,
+        capacity_mw::numeric as capacity_mw,
         primary_fuel,
         other_fuel1,
         other_fuel2,
         other_fuel3,
-        try_cast(commissioning_year as integer) as commissioning_year,
+        commissioning_year::integer as commissioning_year,
         owner,
 
         -- Generation data (reported)
-        try_cast(generation_gwh_2013 as numeric) as generation_gwh_2013,
-        try_cast(generation_gwh_2014 as numeric) as generation_gwh_2014,
-        try_cast(generation_gwh_2015 as numeric) as generation_gwh_2015,
-        try_cast(generation_gwh_2016 as numeric) as generation_gwh_2016,
-        try_cast(generation_gwh_2017 as numeric) as generation_gwh_2017,
-        try_cast(generation_gwh_2018 as numeric) as generation_gwh_2018,
-        try_cast(generation_gwh_2019 as numeric) as generation_gwh_2019,
+        generation_gwh_2013::numeric as generation_gwh_2013,
+        generation_gwh_2014::numeric as generation_gwh_2014,
+        generation_gwh_2015::numeric as generation_gwh_2015,
+        generation_gwh_2016::numeric as generation_gwh_2016,
+        generation_gwh_2017::numeric as generation_gwh_2017,
+        generation_gwh_2018::numeric as generation_gwh_2018,
+        generation_gwh_2019::numeric as generation_gwh_2019,
         generation_data_source,
 
         -- Estimated generation data
-        try_cast(estimated_generation_gwh_2013 as numeric) as estimated_generation_gwh_2013,
-        try_cast(estimated_generation_gwh_2014 as numeric) as estimated_generation_gwh_2014,
-        try_cast(estimated_generation_gwh_2015 as numeric) as estimated_generation_gwh_2015,
-        try_cast(estimated_generation_gwh_2016 as numeric) as estimated_generation_gwh_2016,
-        try_cast(estimated_generation_gwh_2017 as numeric) as estimated_generation_gwh_2017,
+        estimated_generation_gwh_2013::numeric as estimated_generation_gwh_2013,
+        estimated_generation_gwh_2014::numeric as estimated_generation_gwh_2014,
+        estimated_generation_gwh_2015::numeric as estimated_generation_gwh_2015,
+        estimated_generation_gwh_2016::numeric as estimated_generation_gwh_2016,
+        estimated_generation_gwh_2017::numeric as estimated_generation_gwh_2017,
 
         -- Metadata
         source as data_source,
