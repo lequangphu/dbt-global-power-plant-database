@@ -13,6 +13,8 @@ models:
         description: "Classification of fuel type: Renewable, Nuclear, Fossil, Other, or Unknown"
         tests:
           - not_null
+          - accepted_values:
+              values: ['Renewable', 'Nuclear', 'Fossil', 'Other', 'Unknown']
       - name: plant_age_years
         description: "Age of plant in years (current year - commissioning year)"
       - name: has_estimated_generation

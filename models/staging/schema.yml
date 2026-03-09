@@ -50,16 +50,35 @@ models:
           - not_null
       - name: country_name
         description: "Full country name"
+      - name: latitude
+        description: "Latitude of the power plant location"
+        tests:
+          - not_null:
+              config:
+                error_if: ">100"
+          - valid_latitude
+      - name: longitude
+        description: "Longitude of the power plant location"
+        tests:
+          - not_null:
+              config:
+                error_if: ">100"
+          - valid_longitude
       - name: capacity_mw
         description: "Electrical generating capacity in megawatts"
         tests:
-          - not_null
+          - not_null:
+              config:
+                error_if: ">100"
+          - positive_capacity
       - name: primary_fuel
         description: "Primary type of fuel used for generation (e.g., Hydro, Solar, Wind, Coal, Gas, Oil, Nuclear, Biomass, etc.)"
         tests:
           - not_null
       - name: commissioning_year
         description: "Year the power plant was commissioned"
+        tests:
+          - valid_commissioning_year
       - name: data_quality_score
         description: "Percentage of critical fields that have values (0-100)"
       - name: fields_present_count
