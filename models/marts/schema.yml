@@ -36,3 +36,56 @@ models:
         description: "Carbon intensity (tonnes CO2 per GWh generated)"
       - name: fuel_types_count
         description: "Number of different fuel types in the country"
+
+  - name: dim_plants
+    description: "Dimension table for power plants with surrogate keys. Contains slowly changing dimension attributes with Type 2 tracking via snapshots."
+    columns:
+      - name: plant_key
+        description: "Surrogate key (MD5 hash of power_plant_id) for fact table joins"
+        tests:
+          - unique
+          - not_null
+      - name: power_plant_id
+        description: "Natural key - Global Power Plant Database identifier"
+        tests:
+          - not_null
+      - name: power_plant_name
+        description: "Name of the power plant"
+      - name: country_code
+        description: "3-letter ISO country code"
+        tests:
+          - not_null
+      - name: country_name
+        description: "Full country name"
+      - name: latitude
+        description: "Plant latitude coordinate"
+      - name: longitude
+        description: "Plant longitude coordinate"
+      - name: capacity_mw
+        description: "Nameplate capacity in megawatts"
+      - name: primary_fuel
+        description: "Primary fuel type"
+        tests:
+          - not_null
+      - name: fuel_category
+        description: "Fuel category classification (Renewable, Nuclear, Fossil, Other)"
+        tests:
+          - not_null
+      - name: commissioning_year
+        description: "Year the plant was commissioned"
+      - name: plant_age_years
+        description: "Age of plant in years"
+      - name: owner
+        description: "Plant owner/operator"
+      - name: geolocation_source
+        description: "Source of geolocation data"
+      - name: data_source
+        description: "Source of plant data"
+      - name: url
+        description: "Source URL for plant information"
+      - name: loaded_at
+        description: "Timestamp when record was loaded"
+      - name: valid_from
+        description: "Start date for this record (Type 2 SCD)"
+      - name: valid_to
+        description: "End date for this record (9999-12-31 for current)"
