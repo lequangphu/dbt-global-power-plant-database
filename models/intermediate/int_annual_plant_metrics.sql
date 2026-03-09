@@ -12,6 +12,9 @@ joined as (
         g.report_year,
         g.generation_gwh,
         g.data_source_type,
+        -- Location
+        p.country_code,
+        p.country_name,
         -- Plant attributes
         p.capacity_mw,
         p.primary_fuel,

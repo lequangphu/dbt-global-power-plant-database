@@ -1,0 +1,32 @@
+version: 2
+
+models:
+  - name: mart_country_fuel_summary
+    description: "Country-level aggregates by year for BI consumption. Includes renewable share, carbon intensity, and capacity metrics. This is the primary mart for country-level power analysis."
+    columns:
+      - name: country_code
+        description: "3-letter ISO country code"
+        tests:
+          - not_null
+      - name: country_name
+        description: "Full country name"
+      - name: report_year
+        description: "Year of metrics"
+        tests:
+          - not_null
+      - name: country_total_capacity_mw
+        description: "Total electrical capacity in megawatts"
+        tests:
+          - not_null
+      - name: country_total_generation_gwh
+        description: "Total electricity generation in gigawatt-hours"
+      - name: renewable_capacity_mw
+        description: "Total renewable capacity in megawatts"
+      - name: renewable_capacity_pct
+        description: "Renewable capacity as percentage of total capacity"
+      - name: renewable_generation_pct
+        description: "Renewable generation as percentage of total generation"
+      - name: carbon_intensity_tco2_per_gwh
+        description: "Carbon intensity (tonnes CO2 per GWh generated)"
+      - name: fuel_types_count
+        description: "Number of different fuel types in the country"

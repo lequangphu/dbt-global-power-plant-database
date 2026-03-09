@@ -43,3 +43,33 @@ models:
         description: "Year-over-year percentage change in generation"
       - name: capacity_utilization_yoy_change_pct
         description: "Year-over-year change in capacity utilization (percentage points)"
+
+  - name: int_country_metrics
+    description: "Country-fuel-year level aggregates with rankings for fuel dominance and renewable capacity."
+    columns:
+      - name: country_code
+        description: "3-letter ISO country code"
+        tests:
+          - not_null
+      - name: country_name
+        description: "Full country name"
+      - name: fuel_category
+        description: "Fuel category (Renewable, Nuclear, Fossil, Other)"
+      - name: primary_fuel
+        description: "Primary fuel type"
+      - name: report_year
+        description: "Year of metrics"
+        tests:
+          - not_null
+      - name: plant_count
+        description: "Number of power plants"
+      - name: total_capacity_mw
+        description: "Total capacity in megawatts"
+      - name: total_generation_gwh
+        description: "Total generation in gigawatt-hours"
+      - name: total_co2_emissions_tonnes
+        description: "Total CO2 emissions in tonnes"
+      - name: rank_by_capacity_in_country
+        description: "Rank of fuel by capacity within country-year"
+      - name: global_renewable_rank
+        description: "Global rank by renewable capacity"
