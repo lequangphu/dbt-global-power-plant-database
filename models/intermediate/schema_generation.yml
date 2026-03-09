@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: int_generation_unpivoted
+    description: "Generation data transformed from wide format (2013-2019 columns) to tall format (one row per plant-year). This enables time-series analysis and proper fact table design."
+    columns:
+      - name: power_plant_id
+        description: "Unique identifier for the power plant"
+        tests:
+          - not_null
+      - name: report_year
+        description: "Year of generation data (2013-2019)"
+        tests:
+          - not_null
+      - name: data_source_type
+        description: "Type of data: 'reported' (actual) or 'estimated' (modelled)"
+        tests:
+          - not_null
+      - name: generation_gwh
+        description: "Electricity generation in gigawatt-hours"
+        tests:
+          - not_null
