@@ -23,3 +23,23 @@ models:
         description: "True if capacity_mw is greater than 0"
       - name: data_quality_score
         description: "Percentage of critical fields that have values (0-100)"
+
+  - name: int_annual_plant_metrics
+    description: "Annual plant-level metrics including capacity utilization, CO2 emissions, and year-over-year growth calculations using window functions."
+    columns:
+      - name: power_plant_id
+        description: "Unique identifier for the power plant"
+        tests:
+          - not_null
+      - name: report_year
+        description: "Year of metrics"
+        tests:
+          - not_null
+      - name: capacity_utilization_pct
+        description: "Capacity utilization percentage (generation / max possible)"
+      - name: co2_emissions_tonnes
+        description: "Estimated CO2 emissions in tonnes"
+      - name: generation_yoy_growth_pct
+        description: "Year-over-year percentage change in generation"
+      - name: capacity_utilization_yoy_change_pct
+        description: "Year-over-year change in capacity utilization (percentage points)"
