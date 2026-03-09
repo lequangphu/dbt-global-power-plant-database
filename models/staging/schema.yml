@@ -1,0 +1,66 @@
+version: 2
+
+sources:
+  - name: global_power_plant_database
+    description: "A comprehensive, open source database of power plants around the world from the World Resources Institute."
+    tables:
+      - name: global_power_plant_database
+        description: "Raw seed data from the Global Power Plant Database v1.3.0"
+        columns:
+          - name: country
+            description: "3 letter country code"
+            tests:
+              - not_null
+          - name: gppd_idnr
+            description: "Global Power Plant Database identifier (10 or 12 character alphanumeric)"
+            tests:
+              - unique
+              - not_null
+          - name: capacity_mw
+            description: "Electrical generating capacity in megawatts"
+            tests:
+              - not_null
+          - name: primary_fuel
+            description: "Primary type of fuel used for generation"
+            tests:
+              - not_null
+          - name: latitude
+            description: "Latitude of the power plant location"
+            tests:
+              - not_null
+          - name: longitude
+            description: "Longitude of the power plant location"
+            tests:
+              - not_null
+
+models:
+  - name: stg_global_power_plants
+    description: "Staging model for the Global Power Plant Database with cleaned and renamed columns."
+    columns:
+      - name: power_plant_id
+        description: "Unique identifier for the power plant"
+        tests:
+          - unique
+          - not_null
+      - name: power_plant_name
+        description: "Name of the power plant"
+      - name: country_code
+        description: "3 letter ISO country code"
+        tests:
+          - not_null
+      - name: country_name
+        description: "Full country name"
+      - name: capacity_mw
+        description: "Electrical generating capacity in megawatts"
+        tests:
+          - not_null
+      - name: primary_fuel
+        description: "Primary type of fuel used for generation (e.g., Hydro, Solar, Wind, Coal, Gas, Oil, Nuclear, Biomass, etc.)"
+        tests:
+          - not_null
+      - name: commissioning_year
+        description: "Year the power plant was commissioned"
+      - name: data_quality_score
+        description: "Percentage of critical fields that have values (0-100)"
+      - name: fields_present_count
+        description: "Count of critical fields present (out of 7)"
