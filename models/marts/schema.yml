@@ -89,3 +89,40 @@ models:
         description: "Start date for this record (Type 2 SCD)"
       - name: valid_to
         description: "End date for this record (9999-12-31 for current)"
+
+  - name: fct_generation_annual
+    description: "Fact table for annual power plant generation. Contains foreign keys to dimensions and numeric measures (facts) for analysis. Grain: one row per plant per year."
+    columns:
+      - name: plant_key
+        description: "Foreign key to dim_plants"
+        tests:
+          - not_null
+          - relationships:
+              to: dim_plants
+              field: plant_key
+      - name: date_key
+        description: "Date key for time dimension (year as date)"
+        tests:
+          - not_null
+      - name: report_year
+        description: "Year of generation data"
+        tests:
+          - not_null
+      - name: primary_fuel
+        description: "Degenerate dimension - primary fuel type"
+      - name: fuel_category
+        description: "Degenerate dimension - fuel category"
+      - name: generation_gwh
+        description: "Generation in gigawatt-hours (fact/measure)"
+      - name: capacity_mw
+        description: "Capacity in megawatts (degenerate dimension/fact)"
+      - name: capacity_utilization_pct
+        description: "Capacity utilization percentage (fact/measure)"
+      - name: co2_emissions_tonnes
+        description: "CO2 emissions in tonnes (fact/measure)"
+      - name: data_source_type
+        description: "Type of data source (reported, estimated, etc.)"
+      - name: generation_yoy_growth_pct
+        description: "Year-over-year growth percentage (fact/measure)"
+      - name: capacity_utilization_yoy_change_pct
+        description: "YoY change in capacity utilization (fact/measure)"
