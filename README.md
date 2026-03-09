@@ -85,6 +85,22 @@ This stage includes:
 - ✅ Comprehensive test suite (15+ tests)
 - ✅ Full documentation
 
+## Stage 2 Complete
+
+This stage includes:
+- ✅ Unpivoted generation data (wide → tall: ~29k plants → ~170k plant-year records)
+- ✅ CO2 emissions calculation macro
+- ✅ Annual plant metrics with window functions (YoY analysis)
+- ✅ Country-level aggregates mart
+- ✅ Business logic tests (36+ total tests)
+- ✅ Full documentation
+
+**Key Metrics:**
+- ~170,000 plant-year records from unpivoting wide-format generation columns
+- Window functions for time-series analysis (LAG, ROW_NUMBER)
+- Carbon emissions calculated across all records
+- Country-level renewable share and carbon intensity metrics
+
 ## License
 
 The data is sourced from the Global Power Plant Database by World Resources Institute, available under the [CC-BY-4.0 license](https://creativecommons.org/licenses/by/4.0/).
