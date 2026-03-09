@@ -24,6 +24,12 @@ models:
         description: "Total renewable capacity in megawatts"
       - name: renewable_capacity_pct
         description: "Renewable capacity as percentage of total capacity"
+        tests:
+          - renewable_share_valid:
+              arguments:
+                  capacity_column: country_total_capacity_mw
+                  renewable_column: renewable_capacity_mw
+                  share_column: renewable_capacity_pct
       - name: renewable_generation_pct
         description: "Renewable generation as percentage of total generation"
       - name: carbon_intensity_tco2_per_gwh

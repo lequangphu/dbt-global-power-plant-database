@@ -41,6 +41,12 @@ models:
         description: "Estimated CO2 emissions in tonnes"
       - name: generation_yoy_growth_pct
         description: "Year-over-year percentage change in generation"
+        tests:
+          - generation_trend_plausible:
+              arguments:
+                  year_column: report_year
+                  generation_column: generation_gwh
+                  yoy_column: generation_yoy_growth_pct
       - name: capacity_utilization_yoy_change_pct
         description: "Year-over-year change in capacity utilization (percentage points)"
 
