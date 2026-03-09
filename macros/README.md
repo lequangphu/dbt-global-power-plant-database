@@ -20,3 +20,24 @@ Classifies power plant fuels into categories: Renewable, Nuclear, Fossil, Other,
 - **Fossil**: Coal, Gas, Oil, Petcoke, Cogeneration
 - **Other**: Other, Waste
 - **Unknown**: Anything not matched
+
+## `calculate_co2_emissions(generation_column, fuel_column)`
+
+Calculates CO2 emissions in tonnes based on generation (MWh) and fuel type.
+
+**Parameters:**
+- `generation_column` - Column reference with generation in MWh/GWh
+- `fuel_column` - Column reference with fuel type
+
+**Returns:** Numeric value representing CO2 emissions in tonnes
+
+**Emission factors (tCO2/MWh):**
+- Coal: 0.82 | Oil: 0.65 | Gas: 0.35 | Nuclear: 0.012
+- Renewables: ~0.02 | Biomass: 0.0 (carbon neutral)
+
+**Example:**
+```sql
+{{ calculate_co2_emissions('generation_gwh', 'primary_fuel') }}
+```
+
+> **Note:** Emission factors are approximate averages from IPCC guidelines.
