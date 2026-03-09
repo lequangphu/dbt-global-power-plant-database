@@ -26,3 +26,6 @@ profiles/profiles.yml
 
 # Interview prep materials
 *interview-prep.md
+
+# Git worktrees
+.worktrees
