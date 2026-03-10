@@ -126,3 +126,32 @@ models:
         description: "Year-over-year growth percentage (fact/measure)"
       - name: capacity_utilization_yoy_change_pct
         description: "YoY change in capacity utilization (fact/measure)"
+
+  - name: fct_capacity_snapshot
+    description: "Incremental snapshot table capturing latest capacity per plant. Uses incremental materialization for efficient updates on subsequent runs."
+    columns:
+      - name: power_plant_id
+        description: "Unique plant identifier (unique key for incremental)"
+        tests:
+          - unique
+          - not_null
+      - name: power_plant_name
+        description: "Name of the power plant"
+      - name: country_code
+        description: "3-letter ISO country code"
+      - name: country_name
+        description: "Full country name"
+      - name: primary_fuel
+        description: "Primary fuel type"
+      - name: fuel_category
+        description: "Fuel category classification"
+      - name: capacity_mw
+        description: "Capacity at time of snapshot"
+      - name: commissioning_year
+        description: "Year the plant was commissioned"
+      - name: plant_age_years
+        description: "Age of plant in years at snapshot time"
+      - name: snapshot_date
+        description: "Date when snapshot was taken"
+      - name: snapshot_at
+        description: "Timestamp when snapshot was taken"
