@@ -19,3 +19,11 @@ clean-targets:
 models:
   dbt_global_power_plant_database:
     +materialized: view
+
+snapshots:
+  dbt_global_power_plant_database:
+    +target_schema: snapshots
+    +unique_key: power_plant_id
+    +strategy: timestamp
+    +updated_at: valid_from
+    +snapshot_timestamp_column: snapshot_at
