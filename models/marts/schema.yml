@@ -36,3 +36,167 @@ models:
         description: "Carbon intensity (tonnes CO2 per GWh generated)"
       - name: fuel_types_count
         description: "Number of different fuel types in the country"
+
+  - name: dim_plants
+    description: |
+      **Dimension Table:** Power Plants
+
+      This dimension table contains descriptive attributes about power plants.
+      Uses a surrogate key (MD5 hash) for efficient joins with fact tables.
+
+      **Grain:** One row per power plant
+
+      **Source:** `int_plants_enriched`
+
+      **Type 2 SCD:** Historical changes tracked via `snap_plants_history`
+
+      **Key Attributes:**
+      - `plant_key`: Surrogate key for fact table joins
+      - `power_plant_id`: Natural key (source system identifier)
+      - `fuel_category`: Classification (Renewable, Nuclear, Fossil, Other)
+      - `capacity_mw`: Nameplate capacity
+    tests:
+      - scd_dates_valid:
+          from_col: valid_from
+          to_col: valid_to
+    columns:
+      - name: plant_key
+        description: "Surrogate key - MD5 hash of power_plant_id. Use this for joins with fact tables."
+        tests:
+          - unique
+          - not_null
+      - name: power_plant_id
+        description: "Natural key - Global Power Plant Database identifier"
+        tests:
+          - not_null
+      - name: power_plant_name
+        description: "Name of the power plant"
+      - name: country_code
+        description: "3-letter ISO country code"
+        tests:
+          - not_null
+      - name: country_name
+        description: "Full country name"
+      - name: latitude
+        description: "Plant latitude coordinate"
+      - name: longitude
+        description: "Plant longitude coordinate"
+      - name: capacity_mw
+        description: "Nameplate capacity in megawatts"
+      - name: primary_fuel
+        description: "Primary fuel type"
+        tests:
+          - not_null
+      - name: fuel_category
+        description: "Fuel category classification (Renewable, Nuclear, Fossil, Other)"
+        tests:
+          - not_null
+      - name: commissioning_year
+        description: "Year the plant was commissioned"
+      - name: plant_age_years
+        description: "Age of plant in years"
+      - name: owner
+        description: "Plant owner/operator"
+      - name: geolocation_source
+        description: "Source of geolocation data"
+      - name: data_source
+        description: "Source of plant data"
+      - name: url
+        description: "Source URL for plant information"
+      - name: loaded_at
+        description: "Timestamp when record was loaded"
+      - name: valid_from
+        description: "SCD Type 2 valid from date - when this record became current"
+      - name: valid_to
+        description: "SCD Type 2 valid to date - when this record was superseded (9999-12-31 for current records)"
+
+  - name: fct_generation_annual
+    description: |
+      **Fact Table:** Annual Power Plant Generation
+
+      This fact table contains quantitative metrics (measures) for power plant
+      generation on an annual basis. Each row represents one plant-year.
+
+      **Grain:** One row per plant per year
+
+      **Foreign Keys:**
+      - `plant_key` → `dim_plants.plant_key`
+      - `date_key` → Time dimension (year as date)
+
+      **Measures (Facts):**
+      - `generation_gwh`: Electricity generated
+      - `capacity_mw`: Nameplate capacity
+      - `capacity_utilization_pct`: Efficiency metric
+      - `co2_emissions_tonnes`: Carbon emissions
+      - `generation_yoy_growth_pct`: Year-over-year change
+
+      **Degenerate Dimensions:** `report_year`, `primary_fuel`, `fuel_category`
+
+      **Business Questions Answered:**
+      - What was total generation by country/year?
+      - Which plants have highest capacity utilization?
+      - How do emissions vary by fuel type over time?
+      - What are the YoY growth trends?
+    columns:
+      - name: plant_key
+        description: "Foreign key to dim_plants"
+        tests:
+          - not_null
+          - relationships:
+              to: dim_plants
+              field: plant_key
+      - name: date_key
+        description: "Date key for time dimension (year as date)"
+        tests:
+          - not_null
+      - name: report_year
+        description: "Year of generation data"
+        tests:
+          - not_null
+      - name: primary_fuel
+        description: "Degenerate dimension - primary fuel type"
+      - name: fuel_category
+        description: "Degenerate dimension - fuel category"
+      - name: generation_gwh
+        description: "Generation in gigawatt-hours (fact/measure)"
+      - name: capacity_mw
+        description: "Capacity in megawatts (degenerate dimension/fact)"
+      - name: capacity_utilization_pct
+        description: "Capacity utilization percentage (fact/measure)"
+      - name: co2_emissions_tonnes
+        description: "CO2 emissions in tonnes (fact/measure)"
+      - name: data_source_type
+        description: "Type of data source (reported, estimated, etc.)"
+      - name: generation_yoy_growth_pct
+        description: "Year-over-year growth percentage (fact/measure)"
+      - name: capacity_utilization_yoy_change_pct
+        description: "YoY change in capacity utilization (fact/measure)"
+
+  - name: fct_capacity_snapshot
+    description: "Incremental snapshot table capturing latest capacity per plant. Uses incremental materialization for efficient updates on subsequent runs."
+    columns:
+      - name: power_plant_id
+        description: "Unique plant identifier (unique key for incremental)"
+        tests:
+          - unique
+          - not_null
+      - name: power_plant_name
+        description: "Name of the power plant"
+      - name: country_code
+        description: "3-letter ISO country code"
+      - name: country_name
+        description: "Full country name"
+      - name: primary_fuel
+        description: "Primary fuel type"
+      - name: fuel_category
+        description: "Fuel category classification"
+      - name: capacity_mw
+        description: "Capacity at time of snapshot"
+      - name: commissioning_year
+        description: "Year the plant was commissioned"
+      - name: plant_age_years
+        description: "Age of plant in years at snapshot time"
+      - name: snapshot_date
+        description: "Date when snapshot was taken"
+      - name: snapshot_at
+        description: "Timestamp when snapshot was taken"

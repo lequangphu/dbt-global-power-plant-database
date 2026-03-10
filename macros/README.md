@@ -41,3 +41,22 @@ Calculates CO2 emissions in tonnes based on generation (MWh) and fuel type.
 ```
 
 > **Note:** Emission factors are approximate averages from IPCC guidelines.
+
+## `calculate_capacity_utilization(generation_column, capacity_column)`
+
+Calculates capacity utilization percentage.
+
+**Parameters:**
+- `generation_column` - Generation in GWh
+- `capacity_column` - Capacity in MW
+
+**Returns:** Capacity utilization percentage (0-100)
+
+**Formula:** `(generation_gwh × 1000) / (capacity_mw × 8760) × 100`
+
+**Example:**
+```sql
+{{ calculate_capacity_utilization('generation_gwh', 'capacity_mw') }}
+```
+
+> **Note:** Uses `safe_divide` helper to handle division by zero gracefully.
