@@ -39,6 +39,10 @@ models:
 
   - name: dim_plants
     description: "Dimension table for power plants with surrogate keys. Contains slowly changing dimension attributes with Type 2 tracking via snapshots."
+    tests:
+      - scd_dates_valid:
+          from_col: valid_from
+          to_col: valid_to
     columns:
       - name: plant_key
         description: "Surrogate key (MD5 hash of power_plant_id) for fact table joins"
