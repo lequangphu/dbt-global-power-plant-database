@@ -2,6 +2,68 @@
 
 Consumption-ready models for BI tools and analysis.
 
+## Dimensional Model (Stage 3)
+
+This project follows **Kimball dimensional modeling methodology** with a star schema:
+
+### Dimension Tables
+
+#### `dim_plants.sql`
+
+**Purpose:** Power plant dimension with surrogate keys
+
+**Grain:** One row per power plant
+
+**Key Features:**
+- **Surrogate key:** `plant_key` (MD5 hash of power_plant_id)
+- **Natural key:** `power_plant_id` (source system identifier)
+- **Type 2 SCD:** Historical changes tracked via `snap_plants_history`
+
+**Columns:**
+- `plant_key` - Surrogate key for fact table joins
+- `power_plant_id` - Natural key
+- `power_plant_name`, `country_code`, `country_name`
+- `latitude`, `longitude`, `capacity_mw`
+- `primary_fuel`, `fuel_category`, `commissioning_year`
+- `valid_from`, `valid_to` - SCD Type 2 date fields
+
+### Fact Tables
+
+#### `fct_generation_annual.sql`
+
+**Purpose:** Annual power plant generation metrics
+
+**Grain:** One row per plant per year
+
+**Foreign Keys:**
+- `plant_key` → `dim_plants.plant_key`
+- `date_key` → Time dimension (year as date)
+
+**Measures (Facts):**
+- `generation_gwh` - Electricity generated
+- `capacity_mw` - Nameplate capacity
+- `capacity_utilization_pct` - Efficiency metric
+- `co2_emissions_tonnes` - Carbon emissions
+- `generation_yoy_growth_pct` - Year-over-year change
+
+**Degenerate Dimensions:** `report_year`, `primary_fuel`, `fuel_category`
+
+**Questions this answers:**
+- What was total generation by country/year?
+- Which plants have highest capacity utilization?
+- How do emissions vary by fuel type over time?
+- What are the YoY growth trends?
+
+#### `fct_capacity_snapshot.sql`
+
+**Purpose:** Incremental snapshot of latest plant capacity
+
+**Materialization:** Incremental (delete+insert strategy for Postgres)
+
+**Grain:** One row per plant (latest state)
+
+**Use Case:** Track current capacity without reprocessing all historical data
+
 ## Models
 
 ### `mart_country_fuel_summary.sql`

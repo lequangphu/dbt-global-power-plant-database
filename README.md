@@ -101,6 +101,37 @@ This stage includes:
 - Carbon emissions calculated across all records
 - Country-level renewable share and carbon intensity metrics
 
+## Stage 3 Complete
+
+This stage includes:
+- ✅ Dimensional model with surrogate keys (Kimball methodology)
+- ✅ Annual generation fact table with foreign keys
+- ✅ Incremental capacity snapshot model
+- ✅ Type 2 SCD for tracking plant attribute changes
+- ✅ Comprehensive test suite (48+ tests)
+- ✅ Full dbt documentation with lineage
+
+**Key Achievements:**
+- Proper star schema with fact/dimension tables
+- Surrogate keys for efficient joins (MD5 hash)
+- Incremental materialization for performance (delete+insert strategy)
+- Type 2 slowly changing dimensions via dbt snapshots
+- Production-grade test coverage
+
+## Project Complete
+
+All three stages complete:
+- ✅ Stage 1: Foundation (data quality, business logic, testing)
+- ✅ Stage 2: Core Analytics (unpivoting, window functions, marts)
+- ✅ Stage 3: Production Features (dimensional modeling, incremental, SCD)
+
+**Final Stats:**
+- 10 models across staging/intermediate/mart layers
+- 6 reusable macros
+- 48+ tests covering data quality and business logic
+- Full dimensional model following Kimball methodology
+- Incremental and snapshot models for production efficiency
+
 ## License
 
 The data is sourced from the Global Power Plant Database by World Resources Institute, available under the [CC-BY-4.0 license](https://creativecommons.org/licenses/by/4.0/).
